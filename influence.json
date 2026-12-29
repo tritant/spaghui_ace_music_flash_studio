@@ -1,0 +1,17 @@
+{
+  "ace_spec_encoder_v2.safetensors": {
+    "url": "https://huggingface.co/romananderson/ACE-Music-V1-Flash-utils/resolve/489cf0671de7b5d0bf0d070ae833e470e87baee7/ace_spec_encoder_v2.safetensors",
+    "size": 168874368,
+    "sha256": "eb2ae8878c7640df7ac08667d7b7135d11b6a2b1e4a65495709809b3de6605fd"
+  },
+  "flash-audiotok-lm-lora.safetensors": {
+    "url": "https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-LM-Audio-Tokenizer/resolve/4bf3f89aedf20ee4bda487e56814e7dfa730dc02/flash-audiotok-lm-lora.safetensors",
+    "size": 250113600,
+    "sha256": "4dc1372c4352ad15174dbeadad81cbe17c78c8b3d23b54ebaf5e9804c52866b6"
+  },
+  "flash-audiotok-lm-projector.safetensors": {
+    "url": "https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-LM-Audio-Tokenizer/resolve/4bf3f89aedf20ee4bda487e56814e7dfa730dc02/flash-audiotok-lm-projector.safetensors",
+    "size": 34637536,
+    "sha256": "a30c1d60cf03e14ce31f7b91a13f54b682819615515dfeda6ebcc9b5a7f99696"
+  }
+}

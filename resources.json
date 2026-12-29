@@ -1,0 +1,289 @@
+{
+  "tools": {
+    "bs-roformer": {
+      "recipe": {
+        "family": "bs_roformer",
+        "kind": "sep",
+        "license": "Apache-2.0 as listed by the GGUF repository; the checkpoint's source is undocumented"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/BS-RoFormer-ep368-GGUF/bs-roformer-ep368-q8_0.gguf",
+      "sha256": "c3d3fc0ebf20a21f6dec38df66f919c892efed680dd006de367ec462611200bc",
+      "size": 172533760,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/bs_roformer.json",
+        "git_oid": "8bbb1d5658621bdd158f25d07e5adb4fc06497bd",
+        "size": 3214
+      }
+    },
+    "bs-roformer-sw": {
+      "recipe": {
+        "family": "bs_roformer",
+        "kind": "sep",
+        "license": "Unclear: weight license not stated by the checkpoint's publisher"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/BS-RoFormer-SW-GGUF/bs-roformer-sw-q8_0.gguf",
+      "sha256": "eaaa4319db0d486f228beb277849055f02fac20c51338b411d9f2aca97618c1c",
+      "size": 188281088,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/bs_roformer.json",
+        "git_oid": "8bbb1d5658621bdd158f25d07e5adb4fc06497bd",
+        "size": 3214
+      }
+    },
+    "dbs": {
+      "recipe": {
+        "family": "dbs",
+        "kind": "sep",
+        "license": "Apache-2.0"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/DBS-GGUF/dbs-bsrnn-dnr-f32.gguf",
+      "sha256": "71fb7e90bda319abdcccd40d25e6a1d37db9dbf30d39a328e98e1028850799d4",
+      "size": 18912928,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/dbs.json",
+        "git_oid": "234b6af0ebcb55f1391a8188a185bac3de7f5da4",
+        "size": 2374
+      }
+    },
+    "htdemucs": {
+      "recipe": {
+        "family": "htdemucs",
+        "kind": "sep",
+        "license": "MIT (Meta Demucs)"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/HTDemucs-GGUF/htdemucs-q8_0.gguf",
+      "sha256": "b0f532ac6e5f373aeb11fa0df73253251e133832d9c8b9942dc58f50bc5b4388",
+      "size": 61940768,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/htdemucs.json",
+        "git_oid": "d19c38c68334e308b6c985c2e847b1dfa2ac5b7f",
+        "size": 2615
+      }
+    },
+    "htdemucs-6s": {
+      "recipe": {
+        "family": "htdemucs_6stems",
+        "kind": "sep",
+        "license": "MIT (Meta Demucs)"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/HTDemucs-6stems-GGUF/htdemucs-6stems-q8_0.gguf",
+      "sha256": "71f3d65681a25c28fbf6278fee579f810312eae47d3b26eb04bcd77c77934c0d",
+      "size": 42477600,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/htdemucs_6stems.json",
+        "git_oid": "0ed2014015f0fa0e5682b4e2401e3aa9665e4351",
+        "size": 2735
+      }
+    },
+    "mel-roformer": {
+      "recipe": {
+        "family": "mel_band_roformer",
+        "kind": "sep",
+        "license": "MIT"
+      },
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Mel-Band-RoFormer-GGUF/mel-band-roformer-q8_0.gguf",
+      "sha256": "2dd898ceb0e3812c18d6125dcd60174d35d3da22c94add76b029fbb21fc238fd",
+      "size": 251748928,
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/mel_band_roformer.json",
+        "git_oid": "b866db3bb4e75ac6eed380427e24f920f44f1a84",
+        "size": 3243
+      }
+    },
+    "dettato": {
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/Dettato-GGUF/dettato-f16.gguf",
+      "size": 75177344,
+      "sha256": "cf43934f7b55d8e09b0d65bd2a5a86d63d9849c0aeb7df8b07364a4e45fb36e5",
+      "recipe": {
+        "family": "dettato",
+        "kind": "midi",
+        "license": "Apache-2.0",
+        "sample_rate": 44100
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/dettato.json",
+        "git_oid": "292215b6e5a3e5f357147b97faff65eacaf6fa1b",
+        "size": 2328
+      }
+    },
+    "muscriptor": {
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/MuScriptor-Small-GGUF/muscriptor-small-f32.gguf",
+      "size": 411908672,
+      "sha256": "4bff6f1c45b445e144c176434fbe27614ad6c4686e03f99ee11b17e15163fba2",
+      "recipe": {
+        "family": "muscriptor",
+        "kind": "midi",
+        "license": "CC-BY-NC-4.0 (non-commercial)"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/muscriptor.json",
+        "git_oid": "104223bb36101ab1a6ab0f001fb43f9a76bf6f77",
+        "size": 6683
+      }
+    },
+    "rosvot": {
+      "url": "https://huggingface.co/audio-cpp/SoulX-Singer-GGUF/resolve/ded36295f789661e590e4bf6ad49a25470cf830d/ROSVOT-GGUF/rosvot-f32.gguf",
+      "size": 456486848,
+      "sha256": "2b034b15126b21bd3f8ba7008f35aca51500f0443e5c36bdc85eba957c02ee38",
+      "recipe": {
+        "family": "rosvot",
+        "kind": "midi",
+        "license": "Apache-2.0 (checkpoints), MIT (code)"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/rosvot.json",
+        "git_oid": "e59e77d8aa1c0b602cb01562dea4c8c9c477b36b",
+        "size": 2693
+      }
+    },
+    "sheetsage2-cpp": {
+      "url": "https://huggingface.co/audio-cpp/SheetSage2-GGUF/resolve/4e88814450385334524e50df43724af583f74206/sheetsage2-orig.gguf",
+      "size": 2708224256,
+      "sha256": "d858bfdf5ac7be16261ac6ee38754d6fca502149131b44a5262b4039fb72876e",
+      "recipe": {
+        "family": "sheetsage2",
+        "kind": "midi",
+        "license": "CC-BY-NC-4.0 (non-commercial)"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/sheetsage2.json",
+        "git_oid": "20a3f90f026e2aef859290b536a9ad79a8770a4c",
+        "size": 2915
+      }
+    },
+    "soulx-svs": {
+      "url": "https://huggingface.co/audio-cpp/SoulX-Singer-GGUF/resolve/ded36295f789661e590e4bf6ad49a25470cf830d/SoulX-Singer-GGUF/soulx-singer-q8_0.gguf",
+      "size": 1173681632,
+      "sha256": "c146c09427f88202db37a71869cdd498e6c0e92fa2cd08065bd5c2f735eb82fd",
+      "recipe": {
+        "family": "soulx_singer",
+        "kind": "svs",
+        "license": "Apache-2.0"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/soulx_singer.json",
+        "git_oid": "dc7b25e2f4484a8544715cbc95d5c68298d22e0e",
+        "size": 5395
+      }
+    },
+    "qwen3-asr": {
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/7bf59653219e111a6850422fdbdf27faeb4c3c33/Qwen3-ASR-1.7B-GGUF/qwen3-asr-1.7b-q8_0.gguf",
+      "size": 2473017600,
+      "sha256": "3bc2462eca3a3a8f56abcd860d0943ffdc0546547dde55a9d08589607d6f3936",
+      "aligner": {
+        "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/7bf59653219e111a6850422fdbdf27faeb4c3c33/Qwen3-ForcedAligner-0.6B-GGUF/qwen3-forced-aligner-0.6b-q8_0.gguf",
+        "size": 1142622368,
+        "sha256": "d37d7be5f34ee71a495fe7f391267f1cab88e91b7b7b257df07061eecdea936e"
+      },
+      "recipe": {
+        "family": "qwen3_asr",
+        "kind": "asr",
+        "license": "Apache-2.0 (Qwen3-ASR and Qwen3-ForcedAligner)"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/qwen3_asr.json",
+        "git_oid": "df0f87d6eb3070532418c7d43e7a591e0e279f71",
+        "size": 15317
+      }
+    },
+    "qwen3-asr-small": {
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/7bf59653219e111a6850422fdbdf27faeb4c3c33/Qwen3-ASR-0.6B-GGUF/qwen3-asr-0.6b-q8_0.gguf",
+      "size": 1151279968,
+      "sha256": "5c53bbb9a6b2ade85c16c290c560658ca18b78a23c323378528f1f945683fcbe",
+      "aligner": {
+        "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/7bf59653219e111a6850422fdbdf27faeb4c3c33/Qwen3-ForcedAligner-0.6B-GGUF/qwen3-forced-aligner-0.6b-q8_0.gguf",
+        "size": 1142622368,
+        "sha256": "d37d7be5f34ee71a495fe7f391267f1cab88e91b7b7b257df07061eecdea936e"
+      },
+      "recipe": {
+        "family": "qwen3_asr",
+        "kind": "asr",
+        "license": "Apache-2.0 (Qwen3-ASR and Qwen3-ForcedAligner)"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/qwen3_asr.json",
+        "git_oid": "df0f87d6eb3070532418c7d43e7a591e0e279f71",
+        "size": 15317
+      }
+    },
+    "soulx-svc": {
+      "url": "https://huggingface.co/audio-cpp/SoulX-Singer-GGUF/resolve/ded36295f789661e590e4bf6ad49a25470cf830d/SoulX-Singer-SVC-GGUF/soulx-singer-svc-q8_0.gguf",
+      "size": 1593903776,
+      "sha256": "1ed47055d338ddaadd7951fd8e19057fb9c367725c91e21b1b3761515db39bbb",
+      "recipe": {
+        "family": "soulx_singer",
+        "kind": "svc",
+        "license": "Apache-2.0"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/soulx_singer.json",
+        "git_oid": "dc7b25e2f4484a8544715cbc95d5c68298d22e0e",
+        "size": 5395
+      }
+    },
+    "seed-vc": {
+      "url": "https://huggingface.co/audio-cpp/audio.cpp-gguf/resolve/6cfb9fb92f11caa4c99665eff95f9ed44daad818/SeedVC-MLX-GGUF/seed-vc-mlx-q8_0.gguf",
+      "size": 3120809440,
+      "sha256": "17aaccb16e230a5b105187b7bccf3a67ec9899047cddac255c335c73091a88c8",
+      "recipe": {
+        "family": "seed_vc",
+        "kind": "svc",
+        "license": "GPL-3.0"
+      },
+      "spec": {
+        "url": "https://raw.githubusercontent.com/0xShug0/audio.cpp/b677fc9b75177cc4cafb23a0912c0668f74039ee/model_specs/seed_vc.json",
+        "git_oid": "3bf3b6053304ebad21d1120eee40c436a350d7a6",
+        "size": 11682
+      }
+    }
+  },
+  "engines": {
+    "linux": {
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.4/audio-cpu-linux-x64-98051533e15ce00cc21211ba469b93b006ab58ce8d9c8617291e728a5e8b6266.gz",
+      "size": 31727189,
+      "sha256": "f5aca1f88aaabe385294ff39f0fe1942f16b7b8bbbe4095cc308c64b8629e91a",
+      "raw": "98051533e15ce00cc21211ba469b93b006ab58ce8d9c8617291e728a5e8b6266"
+    },
+    "windows": {
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.4/audio-cpu-windows-x64-56e2f94236f63a8ccdafbaf0f8b96fd4e0fb584039defb627c692fcc1f00bc55.gz",
+      "size": 20626557,
+      "sha256": "28e3c81c0b710212dbadf98000fec03e06f321f11b62a7a37d672b6f7fc15487",
+      "raw": "56e2f94236f63a8ccdafbaf0f8b96fd4e0fb584039defb627c692fcc1f00bc55"
+    },
+    "mac": {
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/download/v0.3.4/audio-metal-arm64-768fd7cc92115a96f2acd1f0fdbaa1a984885ae545092c24d0699eb0b19fdfad.gz",
+      "size": 22897578,
+      "sha256": "0e1a76b70e4122fd4eaa8927f6f690b1dea37f6886ba0fcf838b231d3aa73bd8",
+      "raw": "768fd7cc92115a96f2acd1f0fdbaa1a984885ae545092c24d0699eb0b19fdfad"
+    }
+  },
+  "dettato_engines": {
+    "windows": {
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-windows-x64-vulkan-portable.zip",
+      "size": 59411087,
+      "sha256": "99e8a05111441e504b9c3df7a4f8c4a3d79abc3fd2c4ea14e50d09e11718295f"
+    },
+    "linux": {
+      "url": "https://github.com/0xShug0/audio.cpp/releases/download/v0.9.9/audio-v0.9.9-bin-ubuntu-x64-vulkan-portable.tar.gz",
+      "size": 95517504,
+      "sha256": "6c01ed5f6a6a6add1d15978ed91f4e229f0f10bbaa7f4a7eb1dd98f7ad8a4564"
+    }
+  },
+  "uv": {
+    "mac": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-apple-darwin.tar.gz",
+      "size": 14761448,
+      "sha256": "9f29a3f22aff771cb5695eb5e3f77e359177e6d09ea0278b0aa3928ec6b63fb1"
+    },
+    "windows": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-pc-windows-msvc.zip",
+      "size": 15809813,
+      "sha256": "4599e5fcab7f4eb1c1524c2ead0a95f825971b5d32015cdc22477193b4b7e27f"
+    },
+    "linux": {
+      "url": "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 17300110,
+      "sha256": "5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+    }
+  }
+}

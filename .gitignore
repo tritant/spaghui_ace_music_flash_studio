@@ -1,0 +1,27 @@
+# Local Python and test files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
+
+# Local runtime data and downloaded models
+/models/
+/data/
+/outputs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+*.pt
+*.log

@@ -1,0 +1,198 @@
+[
+  {
+    "id": "sheetsage2",
+    "repository": "m-a-p/SheetSage2",
+    "revision": "fc5537d158e6045d5f45b3410c831fce638ca4c1",
+    "directory": "sheetsage2/SheetSage2",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 20000,
+        "git_oid": "ce18e5ba29e6ad24f24b0bfaa4a682a6cf824ff6"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "size": 589,
+        "git_oid": "d7f9bf8726ca519dc86a42f5464d47fa91354bb4"
+      },
+      {
+        "path": "__init__.py",
+        "size": 39,
+        "git_oid": "534c8db9ea190d93c0fd41b7b683cd516988b7c3"
+      },
+      {
+        "path": "audio_sheetsage2.py",
+        "size": 4289,
+        "git_oid": "264af19012fc986101c17ff002bb6ba5310f14ea"
+      },
+      {
+        "path": "chord_spelling_sheetsage2.py",
+        "size": 9330,
+        "git_oid": "a14a268805080b63c8586fbf767c72e05c1f0bd1"
+      },
+      {
+        "path": "config.json",
+        "size": 2060,
+        "git_oid": "78821b0b41cb1d1affeabe6ed7f0d8983802c43e"
+      },
+      {
+        "path": "configuration_mert2.py",
+        "size": 3860,
+        "git_oid": "f07208f8a08b8743d47026956c622eaa062d6963"
+      },
+      {
+        "path": "configuration_sheetsage2.py",
+        "size": 4119,
+        "git_oid": "752b2c1a72be9b2276ef7d3724b7ec0639c96560"
+      },
+      {
+        "path": "durations_sheetsage2.py",
+        "size": 296,
+        "git_oid": "2ad9c7eabb63733502ebd8cddd94f139b61100fd"
+      },
+      {
+        "path": "exports_sheetsage2.py",
+        "size": 10405,
+        "git_oid": "4bdfaa1f918bb426642d972fecc6f7f4a68d5401"
+      },
+      {
+        "path": "generation_sheetsage2.py",
+        "size": 24722,
+        "git_oid": "da4ee0cd59f4122a1309dec7d8f58e2213de2af5"
+      },
+      {
+        "path": "infer.py",
+        "size": 4253,
+        "git_oid": "0dc1570f28f13263d660df0b018933fbde8de93c"
+      },
+      {
+        "path": "io_sheetsage2.py",
+        "size": 1830,
+        "git_oid": "0e27cc72233ce5b029a01c6d2a5f45ed5f159be6"
+      },
+      {
+        "path": "labels_sheetsage2.py",
+        "size": 978,
+        "git_oid": "879999de3642e95c6f703d7fbe85167cca5c19fa"
+      },
+      {
+        "path": "midi_sheetsage2.py",
+        "size": 4230,
+        "git_oid": "7cc393644c4165b16e93c2cbe9cf5109ef6907ab"
+      },
+      {
+        "path": "model.safetensors",
+        "size": 228738564,
+        "sha256": "b235f68091a5f5b644000f2b5acb57d1e70432aca2b34ab1b9cf27236e1f4274"
+      },
+      {
+        "path": "modeling_mert2.py",
+        "size": 17451,
+        "git_oid": "a2d06ce815f062507dbc54b7bd19e04bd85fe8b0"
+      },
+      {
+        "path": "modeling_sheetsage2.py",
+        "size": 25842,
+        "git_oid": "a21762ae04f8d45dd6328c525c0bae556ffa1ddc"
+      },
+      {
+        "path": "notation_sheetsage2.py",
+        "size": 55775,
+        "git_oid": "a4a6da099b05e7ff956e913a6ab366d96e23f1ce"
+      },
+      {
+        "path": "pipeline_sheetsage2.py",
+        "size": 15022,
+        "git_oid": "bdeb9da32ae4a97b8ddcc66ec9a134c3ab4a9d1c"
+      },
+      {
+        "path": "processing_sheetsage2.py",
+        "size": 5646,
+        "git_oid": "18d89f93954964fce812180e0089c8860d903a4c"
+      },
+      {
+        "path": "processor_config.json",
+        "size": 277,
+        "git_oid": "8dbba2cc459657bf4f17e1c684bd41c636e4e24f"
+      },
+      {
+        "path": "render.py",
+        "size": 1927,
+        "git_oid": "a0c6b690e180ef57b5b5f73b475f981adb513b84"
+      },
+      {
+        "path": "rendering_sheetsage2.py",
+        "size": 15862,
+        "git_oid": "ae3ea8b3cbb62a5b03dce17c336b7c7e46d8332b"
+      },
+      {
+        "path": "requirements.txt",
+        "size": 190,
+        "git_oid": "641a1f9495a5be42a9afe699c89deec5e0508e47"
+      },
+      {
+        "path": "schema_sheetsage2.py",
+        "size": 3893,
+        "git_oid": "a8b21fcd28098af1bee0894f6de4f81ab32ec007"
+      },
+      {
+        "path": "setup_render.py",
+        "size": 1540,
+        "git_oid": "fc0d2cd683a94fd1e434f2ece1277a88f66156bf"
+      },
+      {
+        "path": "tensors_sheetsage2.py",
+        "size": 4645,
+        "git_oid": "aff5b3dff79c21fd26e7674cf7421d65aad764c4"
+      },
+      {
+        "path": "tokenization_sheetsage2.py",
+        "size": 30043,
+        "git_oid": "65c3d2cc13163b69794b6a1c46aa6934aeced47f"
+      }
+    ]
+  },
+  {
+    "id": "sheetsage2",
+    "repository": "m-a-p/MERT-v2-FullSong",
+    "revision": "ef3b0e441d17b9f6ecd3b031d8d6d2d8f25fc683",
+    "directory": "sheetsage2/MERT-v2-FullSong",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 20000,
+        "git_oid": "ce18e5ba29e6ad24f24b0bfaa4a682a6cf824ff6"
+      },
+      {
+        "path": "THIRD_PARTY_NOTICES.md",
+        "size": 541,
+        "git_oid": "b330a93214b6516f4721fa91521332383484a1f0"
+      },
+      {
+        "path": "config.json",
+        "size": 882,
+        "git_oid": "e6adbdaf587c162a7d1e03a252372f90ce0efe8f"
+      },
+      {
+        "path": "configuration_mert2.py",
+        "size": 3860,
+        "git_oid": "f07208f8a08b8743d47026956c622eaa062d6963"
+      },
+      {
+        "path": "model.safetensors",
+        "size": 2529812848,
+        "sha256": "e6dd2ab187d6dd62b6521cd7d8f932e237acf0c5757745a7232082e28391350d"
+      },
+      {
+        "path": "modeling_mert2.py",
+        "size": 17451,
+        "git_oid": "a2d06ce815f062507dbc54b7bd19e04bd85fe8b0"
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size": 215,
+        "git_oid": "54daaeee6f791c77a0057800b1ec1da60190cfb6"
+      }
+    ]
+  }
+]

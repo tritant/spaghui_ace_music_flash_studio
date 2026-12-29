@@ -1,0 +1,5 @@
+ACE Music v1 Flash is licensed under the ACE Music v1 Flash Community License Agreement, Copyright © 2026 TimeDomain, Inc. All Rights Reserved.
+
+This repository is a Model Derivative of ACE Music v1 Flash, https://acemusic.ai. It holds a LoRA that changes the weights of the ACE Music v1 Flash language model, a small projector trained with it, and scripts, but no full ACE Music v1 Flash weights. Merging the LoRA with merge.py produces modified ACE Music v1 Flash language model weights. The fine-tune and the scripts are by HoppouAI. Shared for research, learning and personal projects.
+
+The audio encoder it is used with, AceSpecEncoderV2 by romananderson (https://huggingface.co/romananderson/ACE-Music-V1-Flash-utils), is licensed under Apache-2.0 and is not included here.
